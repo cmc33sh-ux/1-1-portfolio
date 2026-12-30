@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!-- lang="ko": 이 문서가 한국어임을 브라우저와 화면 낭독기에 알림 -->
+<html lang="ko">
+<head>
+  <!-- 한글이 깨지지 않게 하는 문자 설정 -->
+  <meta charset="UTF-8">
+  <!-- 휴대폰에서 화면 폭을 기기 폭에 맞춤. 없으면 반응형 CSS가 제대로 동작하지 않음 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="코디세이에서 프로그래밍을 배우는 이성희의 포트폴리오">
+  <title>프로그래머 이성희 | 포트폴리오</title>
+
+  <!-- 브라우저 탭에 보이는 작은 그림 -->
+  <link rel="icon" href="images/profile.svg">
+
+  <!-- Google Fonts: 제목용 고정폭 글꼴 2개(영문, 한글)와 본문 글꼴 1개 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=JetBrains+Mono:wght@400;700&family=Nanum+Gothic+Coding:wght@400;700&display=swap">
+
+  <!-- 화면 모양을 정하는 CSS 파일 연결 -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 동작을 정하는 JS 파일 연결. defer: HTML을 끝까지 읽은 뒤 실행함 -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- header: 페이지 맨 위 머리말 영역 -->
+  <header class="site-header" id="site-header">
+    <!-- nav: 다른 위치로 이동하는 링크 모음 -->
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="logo" href="#hero">이성희</a>
+
+      <!-- href="#about"을 누르면 id="about"인 섹션으로 이동함 -->
+      <ul class="menu" id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- 버튼 글자는 main.js가 현재 테마에 맞게 바꿈 -->
+      <button class="theme-button" id="theme-button" type="button">다크 모드</button>
+
+      <!-- 햄버거 버튼: 768px 미만에서만 보임. aria-expanded는 메뉴가 열렸는지 알려 주는 값 -->
+      <button class="hamburger" id="hamburger" type="button"
+              aria-label="메뉴 열기" aria-controls="menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- main: 이 페이지의 핵심 내용. 한 페이지에 하나만 씀 -->
+  <main>
+
+    <!-- 1. Hero: 처음 보이는 인사말 -->
+    <section class="hero" id="hero">
+      <div class="editor">
+        <p class="editor-tab">hello.html</p>
+        <!-- code-line마다 CSS가 왼쪽에 줄 번호를 붙임 -->
+        <div class="editor-body">
+          <h1 class="code-line">안녕하세요, <br>프로그래머 이성희입니다</h1>
+          <p class="code-line hero-text">코디세이에서 배운 것을 직접 코드로 만들고 기록합니다.</p>
+          <p class="code-line"><a class="button" href="#projects">프로젝트 보기</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About: 자기소개 -->
+    <section class="section" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about-content" data-reveal>
+        <!-- alt: 그림을 볼 수 없을 때 대신 읽히는 설명 -->
+        <img class="profile-image" src="images/profile.svg" alt="이성희 프로필 그림" width="240" height="240">
+        <div class="about-text">
+          <p>프로그래밍을 처음부터 배우고 있는 이성희입니다.</p>
+          <p>코디세이 입학연수에서 터미널, Docker, Git, 파이썬을 다뤘습니다. 지금은 경남 본과정에서 AI/SW 도구학습을 하고 있습니다.</p>
+          <p>이 페이지는 본과정의 첫 미션입니다. 라이브러리 없이 HTML, CSS, JavaScript만으로 만들었습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills: 배운 기술. article은 따로 떼어 놓아도 뜻이 통하는 내용 하나를 나타냄 -->
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="card-grid">
+        <article class="card" data-reveal>
+          <h3>Python</h3>
+          <p>함수, 딕셔너리, JSON 파일 읽기를 미션에서 사용했습니다.</p>
+        </article>
+        <article class="card" data-reveal>
+          <h3>Git · GitHub</h3>
+          <p>작업을 커밋으로 남기고 GitHub 저장소에 올립니다.</p>
+        </article>
+        <article class="card" data-reveal>
+          <h3>Docker</h3>
+          <p>입학연수 첫 미션에서 Dockerfile과 컨테이너를 다뤘습니다.</p>
+        </article>
+        <article class="card" data-reveal>
+          <h3>HTML · CSS · JS <span class="badge">학습 중</span></h3>
+          <p>이 페이지를 만들며 배우고 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Projects: 카드는 main.js가 GitHub에서 받아 와서 채움 -->
+    <section class="section" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-text" data-reveal>GitHub에 공개한 저장소를 최근 수정한 순서로 보여 줍니다.</p>
+      <!-- 로딩·에러·빈 상태 문구가 들어가는 자리. aria-live: 글자가 바뀌면 화면 낭독기가 읽음 -->
+      <p class="project-status" id="project-status" aria-live="polite"></p>
+      <!-- hidden 클래스가 있으면 보이지 않음. 에러일 때만 main.js가 hidden을 뗌 -->
+      <button class="button hidden" id="retry-button" type="button">다시 시도</button>
+      <div class="card-grid" id="project-list"></div>
+    </section>
+
+    <!-- 5. Contact: 문의 폼 -->
+    <section class="section" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <!-- novalidate: 브라우저 기본 경고창을 끄고 main.js의 검증을 사용함 -->
+      <form class="contact-form" id="contact-form" novalidate data-reveal>
+        <!-- label의 for와 input의 id가 같으면 서로 연결됨. 글자를 눌러도 입력칸이 선택됨 -->
+        <div class="field">
+          <label for="name">이름</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+          <p class="error-message" id="name-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="email">이메일</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+          <p class="error-message" id="email-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="6" aria-describedby="message-error"></textarea>
+          <p class="error-message" id="message-error" aria-live="polite"></p>
+        </div>
+        <button class="button" type="submit">메시지 보내기</button>
+        <p class="success-message" id="success-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- 6. footer: 페이지 맨 아래 꼬리말 영역 -->
+  <footer class="site-footer">
+    <p>&copy; 2026 이성희</p>
+    <!-- target="_blank": 새 탭에서 열림. rel="noopener": 새 탭이 이 페이지를 조작하지 못하게 막음 -->
+    <a href="https://github.com/cmc33sh-ux" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+
+  <!-- 맨 위로 버튼: 300px 이상 스크롤하면 main.js가 보이게 함 -->
+  <button class="top-button" id="top-button" type="button">맨 위로</button>
+
+</body>
+</html>

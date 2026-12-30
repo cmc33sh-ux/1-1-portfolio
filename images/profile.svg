@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <!-- 임시 프로필 그림. 나중에 사진으로 교체함 -->
+  <rect width="240" height="240" fill="#1f2730"/>
+  <circle cx="120" cy="96" r="42" fill="#5cc8b8"/>
+  <path d="M40 240c0-50 34-82 80-82s80 32 80 82z" fill="#5cc8b8"/>
+  <path d="M104 190l-18 16 18 16M136 190l18 16-18 16" fill="none" stroke="#1f2730" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
