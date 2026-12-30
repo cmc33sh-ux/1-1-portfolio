@@ -438,64 +438,20 @@ button, input, textarea {
 }
 
 
-/* ---------- 6. About: 프로필 카드와 이야기 카드 ---------- */
+/* ---------- 6. About: 이야기 카드 ---------- */
 
+/* 모바일은 한 줄에 1개. 768px 이상은 아래 @media에서 3개 */
 .about-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: var(--space-2);
 }
 
-.profile-card {
-  overflow: hidden;           /* 둥근 모서리 밖으로 나온 사진을 자름 */
-  background-color: var(--color-panel);
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-card);
-}
-
-.profile-image {
+/* 카드 안의 일러스트: 카드 폭에 맞추고 비율 유지 */
+.card-image {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;          /* 칸을 비율 유지한 채 채우고, 넘치는 부분은 자름 */
-  object-position: 50% 15%;   /* 얼굴이 잘리지 않게 사진 위쪽을 기준으로 자름 */
-  filter: grayscale(1);
-  transition: filter 0.4s;
-}
-
-.profile-card:hover .profile-image {
-  filter: none;
-}
-
-.profile-caption {
-  position: relative;
-  padding: var(--space-2) var(--space-3);
-}
-
-/* 이름 옆의 주황 점 */
-.profile-caption::after {
-  content: "";
-  position: absolute;
-  top: 1.6rem;
-  right: var(--space-3);
-  width: 9px;
-  height: 9px;
-  background-color: var(--color-accent-bright);
-  border-radius: 50%;
-}
-
-.profile-caption p {
-  color: var(--color-muted);
-  font-family: var(--font-code);
-  font-size: 0.8rem;
-}
-
-/* 머리글은 카드 위, 제목과 설명은 카드 아래로 밀어냄 */
-.story-card .eyebrow {
-  margin-bottom: auto;
-  padding-bottom: var(--space-3);
+  border-radius: 10px;
 }
 
 
@@ -767,8 +723,11 @@ button, input, textarea {
     font-size: 2.6rem;
   }
 
+  .about-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
   /* 카드 4개짜리 묶음은 2칸씩 두 줄 */
-  .about-grid,
   .skill-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -807,7 +766,6 @@ button, input, textarea {
   }
 
   /* 넓은 화면에서는 4개를 한 줄에 */
-  .about-grid,
   .skill-grid {
     grid-template-columns: repeat(4, 1fr);
   }

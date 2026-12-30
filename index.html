@@ -18,11 +18,11 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Inter+Tight:wght@600;800&family=JetBrains+Mono:wght@400;700&family=Nanum+Gothic+Coding:wght@400;700&display=swap">
 
   <!-- 화면 모양을 정하는 CSS 파일 연결 -->
-  <!-- ?v=2: CSS를 크게 바꾸면 숫자를 올림. 브라우저가 저장해 둔 옛 파일 대신 새 파일을 받음 -->
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <!-- ?v=3: CSS나 JS를 크게 바꾸면 숫자를 올림. 브라우저가 저장해 둔 옛 파일 대신 새 파일을 받음 -->
+  <link rel="stylesheet" href="css/style.css?v=3">
 
   <!-- 동작을 정하는 JS 파일 연결. defer: HTML을 끝까지 읽은 뒤 실행함 -->
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </head>
 <body>
 
@@ -83,7 +83,7 @@
       <p class="hero-foot"><span>HTML</span> / <span>CSS</span> / <span>JAVASCRIPT</span></p>
     </section>
 
-    <!-- 2. About: 자기소개. 프로필 카드 1개 + 이야기 카드 3개 -->
+    <!-- 2. About: 자기소개. 이야기 카드 3개 -->
     <section class="section" id="about">
       <div class="section-head" data-reveal>
         <div>
@@ -93,26 +93,24 @@
         <p class="section-text">프로그래밍을 처음부터 배우고 있는 이성희입니다.</p>
       </div>
       <div class="about-grid">
-        <article class="profile-card" data-reveal>
-          <!-- alt: 그림을 볼 수 없을 때 대신 읽히는 설명 -->
-          <img class="profile-image" src="images/profile.jpg" alt="이성희 프로필 사진" width="934" height="1402">
-          <div class="profile-caption">
-            <h3>이성희</h3>
-            <p>Programmer · 학습 중</p>
-          </div>
-        </article>
         <article class="card story-card" data-reveal>
           <p class="eyebrow">입학연수</p>
+          <!-- alt를 비움: 장식 그림이라 화면 낭독기가 건너뜀 -->
+          <img class="card-image" src="images/about-training.svg" alt="" width="320" height="200">
           <h3>도구의 기초</h3>
           <p>코디세이 입학연수에서 터미널, Docker, Git, 파이썬을 다뤘습니다.</p>
         </article>
         <article class="card story-card" data-reveal>
           <p class="eyebrow">본과정</p>
+          <!-- alt를 비움: 장식 그림이라 화면 낭독기가 건너뜀 -->
+          <img class="card-image" src="images/about-course.svg" alt="" width="320" height="200">
           <h3>AI/SW 도구학습</h3>
           <p>지금은 경남 본과정에서 AI/SW 도구학습을 하고 있습니다.</p>
         </article>
         <article class="card story-card" data-reveal>
           <p class="eyebrow">첫 미션</p>
+          <!-- alt를 비움: 장식 그림이라 화면 낭독기가 건너뜀 -->
+          <img class="card-image" src="images/about-mission.svg" alt="" width="320" height="200">
           <h3>이 페이지</h3>
           <p>라이브러리 없이 HTML, CSS, JavaScript만으로 만들었습니다.</p>
         </article>

@@ -17,6 +17,16 @@ const TOP_BUTTON_SCROLL = 300;  // 이만큼(px) 내려가면 맨 위로 버튼 
 const REVEAL_THRESHOLD = 0.2;   // 요소의 20%가 보이면 애니메이션 시작
 
 
+// 저장소 이름 → 카드 그림 파일. 목록에 없는 새 저장소는 기본 그림을 사용함
+const PROJECT_IMAGES = {
+  "1-1-portfolio": "project-portfolio.svg",
+  "mission1": "project-mission1.svg",
+  "quiz-game": "project-quiz.svg",
+  "mission3": "project-mission3.svg",
+  "test1": "project-test1.svg",
+};
+
+
 // ---------- 2. HTML 요소 찾기 ----------
 // querySelector("#menu") → id가 menu인 요소 하나를 찾음
 
@@ -142,10 +152,14 @@ const createProjectCard = (repo) => {
   // 구조분해 할당: repo.name, repo.description 등을 한 번에 꺼냄
   const { name, description, language, html_url } = repo;
 
+  // 객체[이름]: 이름에 맞는 값을 꺼냄. 없으면 undefined라서 || 뒤의 기본 그림을 사용함
+  const image = PROJECT_IMAGES[name] || "project-default.svg";
+
   // 템플릿 리터럴: 백틱(`) 안에서 ${값}으로 값을 끼워 넣음
   // A || B: A가 비어 있으면(null) B를 사용함
   return `
     <article class="card">
+      <img class="card-image" src="images/${image}" alt="" width="320" height="200">
       <h3><a href="${escapeHtml(html_url)}" target="_blank" rel="noopener">${escapeHtml(name)}</a></h3>
       <p>${escapeHtml(description || "저장소 설명이 아직 없습니다.")}</p>
       <p class="project-language">${escapeHtml(language || "언어 정보 없음")}</p>
