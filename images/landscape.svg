@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" preserveAspectRatio="none">
+  <!-- 꼬리말 아래의 언덕과 길 장식 -->
+  <path d="M0 110C180 30 340 60 520 120S860 40 1060 70s280 10 380-20v210H0z" fill="#ff8a3d"/>
+  <path d="M0 170c220-80 420-20 640 0s380-90 560-60 180 20 240 0v150H0z" fill="#f26207"/>
+  <path d="M0 225c260-60 500 10 760-15s460-60 680-15v65H0z" fill="#c94800"/>
+  <path d="M900 0C760 60 960 100 820 150S600 200 640 260" fill="none" stroke="#ffe3cc" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#ffd2ad">
+    <circle cx="999" cy="209" r="2.0"/>
+    <circle cx="638" cy="160" r="1.3"/>
+    <circle cx="701" cy="244" r="1.5"/>
+    <circle cx="1417" cy="170" r="2.0"/>
+    <circle cx="420" cy="217" r="1.7"/>
+    <circle cx="1413" cy="219" r="2.8"/>
+    <circle cx="1081" cy="188" r="3.0"/>
+    <circle cx="186" cy="239" r="2.7"/>
+    <circle cx="1061" cy="196" r="2.8"/>
+    <circle cx="728" cy="248" r="1.4"/>
+    <circle cx="1109" cy="249" r="2.0"/>
+    <circle cx="1303" cy="178" r="2.2"/>
+    <circle cx="399" cy="253" r="1.5"/>
+    <circle cx="820" cy="244" r="2.6"/>
+    <circle cx="409" cy="216" r="2.0"/>
+    <circle cx="59" cy="153" r="2.6"/>
+    <circle cx="967" cy="183" r="1.4"/>
+    <circle cx="1239" cy="194" r="1.9"/>
+    <circle cx="715" cy="196" r="1.2"/>
+    <circle cx="209" cy="179" r="1.9"/>
+    <circle cx="691" cy="176" r="2.0"/>
+    <circle cx="1249" cy="150" r="2.0"/>
+    <circle cx="1337" cy="194" r="2.6"/>
+    <circle cx="173" cy="234" r="1.2"/>
+    <circle cx="795" cy="250" r="2.4"/>
+    <circle cx="408" cy="211" r="2.8"/>
+    <circle cx="888" cy="251" r="2.3"/>
+    <circle cx="177" cy="252" r="2.9"/>
+    <circle cx="810" cy="209" r="1.8"/>
+    <circle cx="173" cy="242" r="1.3"/>
+    <circle cx="260" cy="153" r="1.3"/>
+    <circle cx="953" cy="253" r="2.3"/>
+    <circle cx="1252" cy="255" r="2.2"/>
+    <circle cx="971" cy="234" r="2.9"/>
+    <circle cx="319" cy="220" r="2.1"/>
+    <circle cx="43" cy="151" r="2.6"/>
+    <circle cx="1330" cy="163" r="2.1"/>
+    <circle cx="285" cy="205" r="3.0"/>
+    <circle cx="398" cy="255" r="2.7"/>
+    <circle cx="57" cy="182" r="1.4"/>
+    <circle cx="1026" cy="180" r="2.5"/>
+    <circle cx="667" cy="183" r="2.1"/>
+    <circle cx="268" cy="157" r="2.8"/>
+    <circle cx="724" cy="208" r="2.3"/>
+    <circle cx="1058" cy="203" r="2.7"/>
+    <circle cx="1027" cy="166" r="2.1"/>
+    <circle cx="1072" cy="215" r="1.0"/>
+    <circle cx="901" cy="249" r="1.4"/>
+    <circle cx="8" cy="249" r="2.6"/>
+    <circle cx="352" cy="168" r="1.9"/>
+    <circle cx="246" cy="221" r="1.1"/>
+    <circle cx="1397" cy="216" r="2.1"/>
+    <circle cx="988" cy="250" r="2.6"/>
+    <circle cx="1147" cy="157" r="1.5"/>
+    <circle cx="567" cy="155" r="2.5"/>
+    <circle cx="1039" cy="207" r="2.1"/>
+    <circle cx="129" cy="206" r="1.7"/>
+    <circle cx="1035" cy="227" r="2.0"/>
+    <circle cx="1418" cy="185" r="1.9"/>
+    <circle cx="1092" cy="253" r="2.0"/>
+    <circle cx="507" cy="239" r="2.0"/>
+    <circle cx="531" cy="221" r="2.8"/>
+    <circle cx="414" cy="207" r="1.3"/>
+    <circle cx="249" cy="200" r="1.9"/>
+    <circle cx="148" cy="235" r="1.5"/>
+    <circle cx="149" cy="177" r="2.3"/>
+    <circle cx="250" cy="249" r="1.3"/>
+    <circle cx="1317" cy="234" r="1.7"/>
+    <circle cx="518" cy="167" r="2.9"/>
+    <circle cx="449" cy="245" r="2.9"/>
+    <circle cx="815" cy="212" r="1.3"/>
+    <circle cx="1367" cy="178" r="1.3"/>
+    <circle cx="883" cy="215" r="1.8"/>
+    <circle cx="862" cy="175" r="1.7"/>
+    <circle cx="188" cy="242" r="1.7"/>
+    <circle cx="692" cy="220" r="1.9"/>
+    <circle cx="1440" cy="152" r="1.8"/>
+    <circle cx="1059" cy="229" r="1.6"/>
+    <circle cx="131" cy="164" r="3.0"/>
+    <circle cx="468" cy="163" r="1.2"/>
+    <circle cx="556" cy="155" r="2.8"/>
+    <circle cx="371" cy="184" r="2.5"/>
+    <circle cx="864" cy="236" r="2.6"/>
+    <circle cx="529" cy="201" r="1.3"/>
+    <circle cx="1054" cy="223" r="2.0"/>
+    <circle cx="669" cy="161" r="1.6"/>
+    <circle cx="1409" cy="173" r="1.9"/>
+    <circle cx="148" cy="184" r="2.9"/>
+    <circle cx="1299" cy="161" r="2.6"/>
+    <circle cx="171" cy="227" r="2.7"/>
+  </g>
+</svg>
