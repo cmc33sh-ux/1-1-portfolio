@@ -30,7 +30,7 @@
 | 섹션 | 내용 |
 |---|---|
 | Hero | 인사말, 한 줄 소개, 프로젝트 보기 버튼 |
-| About | 자기소개, 프로필 그림 |
+| About | 자기소개, 프로필 사진 |
 | Skills | 배운 기술 카드 |
 | Projects | GitHub 저장소 카드 |
 | Contact | 문의 폼. 입력 검증까지만 하며 실제로 전송하지 않음 |
@@ -61,7 +61,7 @@
 ├── index.html
 ├── css/style.css
 ├── js/main.js
-├── images/profile.svg
+├── images/          (profile.jpg, profile.svg, 스크린샷)
 └── README.md
 ```
 
