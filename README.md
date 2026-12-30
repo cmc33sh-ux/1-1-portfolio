@@ -5,15 +5,15 @@
 
 ## 배포 URL
 
-(배포 후 작성)
+https://cmc33sh-ux.github.io/1-1-portfolio/
 
 ## 스크린샷
 
 | 구분 | 화면 |
 |---|---|
-| 데스크톱 | (배포 후 추가) |
-| 모바일 | (배포 후 추가) |
-| 다크모드 | (배포 후 추가) |
+| 데스크톱 | <img src="images/screenshot-desktop.png" alt="데스크톱 화면" width="600"> |
+| 모바일 | <img src="images/screenshot-mobile.png" alt="모바일 화면" width="300"> |
+| 다크모드 | <img src="images/screenshot-dark.png" alt="다크모드 화면" width="600"> |
 
 ## 사용 기술
 
